@@ -15,13 +15,6 @@
 
 
 
-> 請在此貼上自己的執行截圖（`![](images/xxx.png)`）：
-> 1. 在 Inspector 調整 position / rotation / scale 的結果
-> 2. Depth buffer 渲染結果
-> 3. Backculling 前後對照
-> 4. 3D Clipping 前後對照
-> 5. 相機移動 / 旋轉後的畫面
-
 ## 3. 實作說明
 
 本作業所有矩陣皆為 **row-major**（`m[row*4+col]`），採 **column vector** 慣例，座標系為右手系，**Y 軸向上**，相機在眼空間中看向 −Z。
@@ -171,7 +164,10 @@ det = | x0 y0 w0 |
 > 僅在 `debugDraw()`（線框）實作；填色用的 `Draw()` 未做裁切。
 
 
+## 4.結果
+<img width="743" height="465" alt="image" src="https://github.com/user-attachments/assets/8f5219f0-05b1-41e5-8345-00024337b210" />
+<img width="744" height="464" alt="image" src="https://github.com/user-attachments/assets/872ea9e0-a549-4e7c-a8d0-7b29ad1bcf02" />
 
-## 4. LLM 使用說明
+## 5. LLM 使用說明
 
 本Hakcmd使用 Claude協助完成。
